@@ -12,7 +12,7 @@ export default function CartDrawer() {
 
   if (items.length === 0) {
     return (
-      <div className="flex h-full flex-col">
+      <div className="flex h-full flex-col bg-background">
         <SheetHeader>
           <SheetTitle>Keranjang</SheetTitle>
         </SheetHeader>
@@ -30,13 +30,13 @@ export default function CartDrawer() {
   }
 
   return (
-    <div className="flex h-full flex-col">
+    <div className="flex h-full flex-col bg-background">
       <SheetHeader>
         <SheetTitle>Keranjang</SheetTitle>
       </SheetHeader>
       <div className="flex-1 space-y-3 overflow-y-auto p-4">
         {items.map(({ product, qty }) => (
-          <div key={product.id} className="flex items-center gap-3 rounded-lg border p-3">
+          <div key={product.id} className="flex items-center gap-3 rounded-lg border bg-card p-3">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={product.gambar} alt={product.nama} className="h-16 w-16 rounded object-cover" />
             <div className="min-w-0 flex-1">
