@@ -1,10 +1,12 @@
 import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = {
-  experimental: {
-    // Allow dev server to be previewed across origins (required for remote previews)
-    allowedDevOrigins: true,
+const nextConfig: NextConfig = {  images: {
+    remotePatterns: [
+      { protocol: "https", hostname: "images.unsplash.com" },
+    ],
   },
+
+
 };
 
 export default nextConfig;
