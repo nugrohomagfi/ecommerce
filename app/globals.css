@@ -121,7 +121,11 @@
   background-size: 16px 16px, 16px 16px;
   background-position: -1px -1px, -1px -1px;
 }
-@layer base {
+@layer base {  :root {
+    color-scheme: light dark;
+  }
+  /* Buttons, badges, etc already use CSS variables via Tailwind theme tokens */
+
   * {
     @apply border-border outline-ring/50;
   }

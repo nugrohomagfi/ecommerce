@@ -11,7 +11,7 @@ export default function CartView() {
 
   if (items.length === 0) {
     return (
-      <section className="container mx-auto px-4 py-10 text-center">
+      <section className="container mx-auto px-4 py-12 text-center">
         <h1 className="mb-2 text-2xl font-semibold">Keranjang Anda kosong</h1>
         <p className="mb-6 text-muted-foreground">Yuk, mulai belanja produk lokal terbaik.</p>
         <Button asChild>
@@ -22,10 +22,10 @@ export default function CartView() {
   }
 
   return (
-    <section className="container mx-auto grid gap-8 px-4 py-8 md:grid-cols-[1fr_380px]">
+    <section className="container mx-auto grid gap-8 px-4 py-12 md:grid-cols-[1fr_380px]">
       <div className="space-y-4">
         {items.map(({ product, qty }) => (
-          <div key={product.id} className="flex items-center gap-4 rounded-lg border p-4">
+          <div key={product.id} className="flex items-center gap-4 rounded-lg border bg-card p-4">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={product.gambar} alt={product.nama} className="h-20 w-20 rounded object-cover" />
             <div className="flex-1">
@@ -47,7 +47,7 @@ export default function CartView() {
           </div>
         ))}
       </div>
-      <div className="h-max space-y-4 rounded-lg border p-4">
+      <div className="h-max space-y-4 rounded-lg border bg-card p-4">
         <div className="flex items-center justify-between">
           <span className="text-muted-foreground">Subtotal</span>
           <span className="font-semibold">{formatRupiah(subtotal)}</span>

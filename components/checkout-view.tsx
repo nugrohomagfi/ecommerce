@@ -37,7 +37,7 @@ export default function CheckoutView() {
   }
 
   return (
-    <section className="container mx-auto grid gap-8 px-4 py-8 md:grid-cols-[1fr_420px]">
+    <section className="container mx-auto grid gap-8 px-4 py-12 md:grid-cols-[1fr_420px]">
       <div className="space-y-4">
         <Card>
           <CardContent className="space-y-4 p-4">
@@ -55,7 +55,7 @@ export default function CheckoutView() {
         </Card>
       </div>
 
-      <div className="h-max space-y-4 rounded-lg border p-4">
+      <div className="h-max space-y-4 rounded-lg border bg-card p-4">
         <h2 className="text-lg font-semibold">Ringkasan Pesanan</h2>
         <div className="space-y-2">
           {items.map(({ product, qty }) => (
